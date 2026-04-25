@@ -50,6 +50,6 @@ Como investigador de vulnerabilidades, me especializo en auditar la salud del ec
 ## Conectemos
 
 * <img src="https://img.shields.io/badge/LinkedIn-Hiericho%20Vieytes-789262?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /> [in/hiericho](https://linkedin.com/in/hiericho)
-* **Peñaflor, Región Metropolitana, Chile 🇨🇱**
+* **Región Metropolitana, Chile 🇨🇱**
 
 *"El buen código, como una planta bien cuidada, crece fuerte y da buenos frutos."*
